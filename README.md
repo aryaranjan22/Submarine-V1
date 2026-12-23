@@ -12,6 +12,20 @@ Simple 9th Grade Physics Syllabus like
 3. Hull (Main Body)
 4. Antenna (Transmitting information, controls)
 5.Batteries (Powering)
+# Total Components Used
+1. ESP32
+2. 2x L298N
+3. Jumpers
+4. silicon tube
+5. PVS pipe or bottle
+6. smaller 200-400ml bottle
+7. Submersible Pumps (maybe ill change to normal motor)
+8. perliastic pumps 2x
+9. 2x 18650 2200mach battery (rechargable)
+10. 18650 Battery holder with on off switch
+11. Battery charger
+12. Epoxy
+13. 1000(something cant find the letter ie upside down h) capacitor
 # Process 
 1. Start by buying all the stuff needed such as ESP32, L298Ns(2x), Jumpers (F2F), Batteries (Li-ion), Casing, Epoxy(for water proofing), Weights (to balance out submarine avg desity)
 2. To Flash code the ESP32 for control and transmission and working of the Submarine, for setting fundamental of action of submarine's any activity
