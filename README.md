@@ -30,6 +30,8 @@ Simple 9th Grade Physics Syllabus like
 3. I am Scared of being Electrocuted
 4. Antenna won't work
 5. Short Curcuit (waterless) damage
+# Code Stuff
+I have use Ariduno IDE for about 1:40hr but i forgot that it did not support Hackatime, so I had to change to VS Code, but it didnt support the type of C++ code then i researched for a while and learnt about the PlatformIO which took 10min of my life to setup and I later pasted and modified the code a bit so that i can get atleast some time, i used Ardiuno.h, Webserver.h, and Wifi.h for major functioning and then procedded with the controls and now i will make up the HTML(whatsoever) to finish the remote control (phone)
 # Inspiration taken from
 1. https://www.youtube.com/watch?v=KLEH8RJsYgI&t=11s&pp=ygUSc3VibWFyaW5lIGRpeSBob21l0gcJCfQIAYcqIYzv
    
